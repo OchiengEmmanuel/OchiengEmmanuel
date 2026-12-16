@@ -41,7 +41,7 @@ I've also contributed to existing software systems through feature development, 
 
 My data and AI experience includes data collection and preparation, Automatic Speech Recognition (ASR) model training, and using AI-powered tools to support software development, research, testing, and problem-solving.
 
-Beyond technology, I bring professional experience in telecommunications, team leadership, and branch management within Customer Experience, combining technical understanding with operational management and business-oriented thinking.
+Beyond technology, I bring professional experience in telecommunications, team leadership, and management from Customer Experience and sales, therefore combining technical understanding with operational management and business-oriented thinking.
 
 **My philosophy:** Technology should solve real problems, improve processes, empower people, and create meaningful value.
 
