@@ -29,7 +29,7 @@
 
 ---
 
-## Who I am?
+## Who I am? Here is a brief overview of my work and experience
 
 I'm a multidisciplinary tech professional with academic backgrounds in **Applied Technology, AI/ML and Data Science**, complemented by studies in Business and Information Technology, a diploma, and additional professional training and certifications.
 
@@ -63,7 +63,7 @@ Beyond technology, I bring professional experience in telecommunications, team l
 
 ---
 
-## 💻 Featured Projects
+## 💻 Some Featured Projects
 
 A selection of projects I've designed, developed, contributed to, or deployed.
 
@@ -80,6 +80,20 @@ _______________________________________________________________________
 
 ### 🔗 **Live:** [CivicFlow](https://www.civicflow.org/)
 CivicFlow is a community engagement platform that allows residents to report local infrastructure issues and track their resolution by community leaders and government departments
+_______________________________________________________________________
+
+### 🔗  [Soko Insights](https://github.com/OchiengEmmanuel/soko_insights)
+Customer Segmentation & Analytics: Developed a clustering-based customer segmentation demo using the UCI Wholesale Customers dataset, contextualized for Kenyan FMCG distributors. Identifies actionable customer segments across dukas, supermarkets, hotels, and kiosks to inform M-Pesa credit strategies, delivery scheduling, and product-mix optimization.
+_______________________________________________________________________
+
+## 🔗 [Telecom analytic](#) 
+A tool to tranform data into growth insights and predictive decision support.
+## 🔗 **Live:** [Network Intrusion Detection System](#)
+Already deployed
+_______________________________________________________________________
+## 🔗 **Live:** [Voice Logger System Engine](#)
+On going project
+_______________________________________________________________________
 
 #### And much more as I continue to live!!!
 
