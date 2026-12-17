@@ -177,8 +177,6 @@ _______________________________________________________________________
 - Data Science Training
 - Systems Administration Training
 - Network Pro
-- Additional Professional Certificates – [Add certificate names]
-
 ---
 
 ## Professional Experience & Leadership
