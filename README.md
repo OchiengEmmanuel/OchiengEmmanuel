@@ -95,7 +95,7 @@ _______________________________________________________________________
 On going project
 _______________________________________________________________________
 
-#### And much more as I continue to live!!!
+#### And much more as I continue to live such as School Management Systems, Invoicing Systems, Delivery Systems!!! Like I said, much much more!!
 
 ---
 
