@@ -14,7 +14,7 @@
 <a href="www.linkedin.com/in/emmanueleraps">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:emhumpreys@gmail.com">
+<a href="mailto:rap3nda@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://wa.me/+254731155464">
@@ -267,7 +267,7 @@ Whether it's software development, data and AI, database systems, cybersecurity,
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:emhumpreys@gmail.com">
+<a href="mailto:rap3nda@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
