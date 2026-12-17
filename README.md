@@ -129,8 +129,28 @@ _______________________________________________________________________
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 
+### Tools & Platforms
+
+<!-- ![Docker](https://img.shields.io/badge/Containerization-Docker-2496ED?style=flat&logo=docker&logoColor=white) -->
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Docker Containers](https://img.shields.io/badge/Containerization-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+### Networking, Cloud & Systems Administration
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat&logo=nmap&logoColor=white)
+![Tcpdump](https://img.shields.io/badge/Tcpdump-2C3E50?style=flat&logo=linux&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white)
+
+- **Network Analysis:** Wireshark, Tcpdump, packet capture, traffic monitoring and protocol analysis.
+- **Network Discovery:** Nmap, network scanning and security auditing.
+- **Cloud Computing:** Microsoft Azure.
+- **Systems Administration:** Windows Server, Fedora and Linux environments.
+- **Network Security:** Access Control Lists (ACLs) and network access management.
 
 ### AI, Data & Emerging Technologies
 
@@ -140,20 +160,13 @@ _______________________________________________________________________
 - Data analysis and visualization
 - AI-powered productivity and research tools
 
-### Tools & Platforms
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
 ---
 
 ## 🎓 Education & Academic Background
 
 - **BSc in Applied Technology**
 - **BSc in Data Science**
-- **BSc Business and Information Technology** – Studies undertaken (not completed, had to drop off in 3rd year to concentrate on family).
+- **BSc Business and Information Technology** <!-- – Studies undertaken (not completed, had to drop off in 3rd year to concentrate on family). -->
 - **Diploma Applied Technology**
 - **Additional Professional Training** – Database Management, Data Science, Systems Administration and other technical disciplines.
 
@@ -204,12 +217,12 @@ Technology evolves constantly, and I enjoy continuously expanding my knowledge.
 
 Current areas of interest include:
 
-- Advanced Database Administration.
+<!-- - Advanced Database Administration. -->
 - Advanced Artificial Intelligence and Machine Learning.
 - Advanced Data Engineering and Analytics.
 - Advanced Cybersecurity and Information Systems.
-- Advanced Software Architecture and Application Development.
 - Emerging AI technologies.
+<!-- - Advanced Software Architecture and Application Development. -->
 
 ---
 
