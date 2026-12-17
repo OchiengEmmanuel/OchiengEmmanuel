@@ -67,7 +67,7 @@ Beyond technology, I bring professional experience in telecommunications, team l
 
 A selection of projects I've designed, developed, and deployed solo.
 
-### 🔗 **Live:** [Pandalift](https://www.pandalift.co.ke/)
+### 🔗 **Live:** [PandaLift](https://www.pandalift.co.ke/)
 A peer-to-peer carpooling project connecting commuters and drivers along shared routes. Installable on Android, iOS, and desktop without an app store.
 _______________________________________________________________________
 
