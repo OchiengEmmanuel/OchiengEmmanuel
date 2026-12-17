@@ -29,9 +29,10 @@
 
 ---
 
-## Who I am? Here is a brief overview of my work and experience
+## Interested on Who I am? Here is a brief overview of my work and experience
+- Feel free to reach me through my attached contact details for more
 
-I'm a multidisciplinary tech professional with academic backgrounds in **Applied Technology, AI/ML and Data Science**, complemented by studies in Business and Information Technology, a diploma, and additional professional training and certifications.
+I'm a multidisciplinary tech professional with academic backgrounds in **Technology, AI/ML, System Administrations, Database and Data Analytics**, complemented by studies in Business Management, and additional professional training and certifications.
 
 My experience spans **software development, data science, artificial intelligence, database administration, systems administration, cybersecurity, telecommunications, and business operations**.
 
