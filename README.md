@@ -177,8 +177,8 @@ _______________________________________________________________________
 
 ## 🎓 Education & Academic Background
 
-- **BSc in Applied Technology**
 - **BSc in Data Science**
+- **BSc in Applied Technology**
 - **BSc Business and Information Technology** <!-- – Studies undertaken (not completed, had to drop off in 3rd year to concentrate on family). -->
 - **Diploma Applied Technology**
 - **Additional Professional Training** – Database Management, Data Science, Systems Administration and other technical disciplines.
