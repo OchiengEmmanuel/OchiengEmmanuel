@@ -35,7 +35,7 @@ I'm a multidisciplinary tech professional with academic backgrounds in **Applied
 
 My experience spans **software development, data science, artificial intelligence, database administration, systems administration, cybersecurity, telecommunications, and business operations**.
 
-I enjoy transforming ideas and real-world challenges into practical technology solutions. My development experience includes designing, building, and deploying business websites, workflow management systems, and speech-related applications.
+I enjoy transforming ideas and real-world challenges into practical technology solutions. My development experience includes designing, building, and deploying business websites and applications, workflow management systems, and speech-related applications.
 
 I've also contributed to existing software systems through feature development, database improvements, system integrations, testing, security enhancements, and technical documentation.
 
