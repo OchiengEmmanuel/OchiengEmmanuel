@@ -71,7 +71,7 @@ A selection of projects I've designed, developed, contributed to, or deployed.
 A peer-to-peer carpooling project connecting commuters and drivers along shared routes. Installable on Android, iOS, and desktop without an app store.
 _______________________________________________________________________
 
-### 🔗 **Live:** [ [Eraps Tech Consultants](https://erapstechconsultants.com/)
+### 🔗 **Live:** [Eraps Tech Consultants](https://erapstechconsultants.com/)
 A consulting firm that helps SMEs, NGOs, startups, and growing organizations across Kenya (and remotely elsewhere) with analytics, cybersecurity readiness, governance, networking, and systems support.
 _______________________________________________________________________
 ### 🔗 **Live:** [Blooming Palette Creations](https://bloomingpalettecreations.co.ke/)
